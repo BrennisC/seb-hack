@@ -2,4 +2,8 @@
 	<PropertyGroup Label="Show only relative paths in stacktraces" Condition="$(Configuration) == 'Release'">
 		<PathMap>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)'))=.\</PathMap>
 	</PropertyGroup>
+	<PropertyGroup>
+		<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+		<RuntimeIdentifiers>win-x64</RuntimeIdentifiers>
+	</PropertyGroup>
 </Project>
